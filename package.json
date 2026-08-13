@@ -33,12 +33,14 @@
     "url": "https://github.com/mderazon/seventeen-track-js/issues"
   },
   "homepage": "https://github.com/mderazon/seventeen-track-js#readme",
+  "dependencies": {
+    "node-forge": "^1.3.3"
+  },
   "devDependencies": {
     "@types/google-apps-script": "^2.0.8",
     "@types/node": "^25.0.3",
     "@types/node-forge": "^1.3.14",
     "esbuild": "^0.27.2",
-    "node-forge": "^1.3.3",
     "prettier": "^3.7.4",
     "ts2gas": "^4.2.0",
     "tsx": "^4.21.0",
